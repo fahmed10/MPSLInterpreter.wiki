@@ -57,6 +57,10 @@ All numbers in MPSL are double-precision floating point numbers.
 @print 2 / 3 # Prints 0.6666666666666666
 ```
 
+## Literal Keywords
+
+There are three literal keywords in MPSL: `true`, `false`, and `null`.
+
 ## If Statements
 
 If statements are declared as follows in MPSL:
@@ -112,6 +116,17 @@ Output:
 8
 9
 10
+```
+
+## Boolean Operators
+
+MPSL supports three boolean operators: `!` (negation), `&` logical AND, and `|` logical OR.
+
+For example:
+```r
+@print true & false # Prints False
+@print true | false # Prints True
+@print (!false) # Prints True
 ```
 
 ## Functions
