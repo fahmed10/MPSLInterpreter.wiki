@@ -62,6 +62,19 @@ All numbers in MPSL are double-precision floating point numbers.
 
 There are three literal keywords in MPSL: `true`, `false`, and `null`.
 
+## Arrays
+
+Arrays in MPSL are defined with square brackets:
+```r
+[1, "test", 2] -> var test_array
+```
+
+Arrays are indexed using square brackets as well:
+```r
+[1, "test", 2] -> var test_array
+@print test_array[0] # Prints 1
+```
+
 ## If Statements
 
 If statements are declared as follows in MPSL:
