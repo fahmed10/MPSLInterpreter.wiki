@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 MPSL is a dynamically typed, high-level programming language designed for use as a scripting language. This language reference will contain all of the features of MPSL, along with examples to help you understand how to use them.
 
@@ -9,7 +9,7 @@ Hello World in MPSL:
 @print "Hello World"
 ```
 
-# Comments
+## Comments
 
 MPSL uses the # character for line comments, and ## for block comments.
 ```
@@ -20,7 +20,7 @@ block comment
 ##
 ```
 
-# Variables
+## Variables
 
 Variables in MPSL can be defined with the var keyword, with or without an initializer. If a variable is not initialized, its default value is null.
 ```r
@@ -37,7 +37,7 @@ The current value of a variable can be accessed in the assigning expression with
 @replace @, "t", "1" -> str # Sets str to "1es1 s1ring"
 ```
 
-# Strings
+## Strings
 
 String literals are created by enclosing their value in double quotes. MPSL supports interpolated strings, which can be created by starting them with the @ character. Anything enclosed in curly brackets in an interpolated string will be treated as code. Curly brackets in an interpolated string can be doubled to escape them.
 ```r
@@ -50,7 +50,71 @@ Output:
 Hello, user { }
 ```
 
-# Functions
+## Numbers
+
+All numbers in MPSL are double-precision floating point numbers.
+```r
+@print 2 / 3 # Prints 0.6666666666666666
+```
+
+## If Statements
+
+If statements are declared as follows in MPSL:
+```r
+if CONDITION {
+    ...
+}
+```
+
+For example:
+```r
+5 -> var value
+
+if value < 2 {
+    @print "Value is less than 2"
+} else if value = 5 {
+    @print "Value equals 5" # This line will be executed
+} else {
+    @print "No conditions matched"
+}
+```
+
+Note the use of a single equals sign '=' to check for equality. If statements can have any number of `else if` blocks, and optionally, an `else` block. The above if statements can also be written like this, using arrows for single-line blocks instead of curly braces:
+```r
+if value < 2 => @print "Value is less than 2"
+else if value = 5 => @print "Value equals 5"
+else => @print "No conditions matched"
+```
+
+## While Loops
+
+While loops are declared as follows in MPSL:
+```r
+while CONDITION {
+    ...
+}
+```
+
+For example:
+```r
+5 -> var value
+
+while value < 10 {
+    @ + 1 -> value
+    @print value
+}
+```
+
+Output:
+```
+6
+7
+8
+9
+10
+```
+
+## Functions
 
 All functions in MPSL must start with an @ character. MPSL comes with many built-in functions, but user-defined functions can be created with the fn keyword. Functions implicitly return the value of the last expression in their body.
 ```r
@@ -65,7 +129,7 @@ Functions can also, like all statements which require a block, be declared with 
 ```r
 fn @add x, y => x + y
 ```
-You can explicitly return from a function by using the break keyword:
+You can explicitly return from a function by using the break keyword. Assigning to the break keyword will return that value from the function:
 ```r
 fn @test_value value {
     if value <= 5 {
