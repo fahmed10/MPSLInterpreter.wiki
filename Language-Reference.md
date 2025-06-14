@@ -140,7 +140,7 @@ For example:
 ```r
 @print true & false # Prints False
 @print true | false # Prints True
-@print (!false) # Prints True
+@print !false # Prints True
 ```
 
 ## Functions
