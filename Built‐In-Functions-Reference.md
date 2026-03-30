@@ -3,7 +3,7 @@
 MPSL comes with a set of built-in functions which can be called from anywhere in MPSL code. This page contains information about all built-in functions in MPSL.
 
 > [!IMPORTANT]  
-> This page is not yet complete, so some functions in the language may be missing. All built-in functions can be seen as implemented in the interpreter's code [here](https://github.com/fahmed10/MPSLInterpreter/blob/main/MPSLInterpreter/BuiltInFunctions.cs).
+> This page is not yet complete, so some functions in the language may be missing. All built-in functions can be seen as implemented in the interpreter's code [here](https://github.com/fahmed10/MPSLInterpreter/tree/main/MPSLInterpreter/std_library).
 
 ## @read_file `path`
 
